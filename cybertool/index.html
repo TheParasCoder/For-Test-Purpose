@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberTools | Instant Utility Hub</title>
+    <meta name="description" content="Free instant tools: QR Code Generator, Password Generator. No signup required.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <header>
+        <div class="logo">Cyber<span class="highlight">Tools</span></div>
+        <nav>
+            <a href="#tools">Tools</a>
+            <a href="#monetize">Partner</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Instant Value.<br><span class="gradient-text">Zero Friction.</span></h1>
+            <p>Powerful utilities for everyday tasks. Free forever.</p>
+            <!-- Ad Placeholder Header -->
+            <div class="ad-banner" title="Ad Space: Header Banner (728x90)">
+                <span class="ad-label">Sponsored Interaction</span>
+            </div>
+        </section>
+
+        <section id="tools" class="tools-grid">
+            <!-- QR Code Tool -->
+            <div class="tool-card glass">
+                <div class="tool-icon">📱</div>
+                <h2>QR Generator</h2>
+                <div class="tool-content">
+                    <input type="text" id="qr-input" placeholder="Enter URL or Text...">
+                    <button id="qr-btn" class="glow-btn">Generate QR</button>
+                    <div id="qr-result" class="result-area hidden">
+                        <img id="qr-image" src="" alt="QR Code">
+                        <a id="qr-download" href="#" download="qrcode.png">Download</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Password Tool -->
+            <div class="tool-card glass">
+                <div class="tool-icon">🔒</div>
+                <h2>Secure Pass</h2>
+                <div class="tool-content">
+                    <div class="slider-container">
+                        <label>Length: <span id="pass-len-val">12</span></label>
+                        <input type="range" id="pass-len" min="6" max="32" value="12">
+                    </div>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" id="inc-sym" checked> Symbols</label>
+                        <label><input type="checkbox" id="inc-num" checked> Numbers</label>
+                    </div>
+                    <button id="pass-btn" class="glow-btn">Generate Password</button>
+                    <div id="pass-result" class="result-area hidden">
+                        <input type="text" id="pass-output" readonly>
+                        <button id="copy-btn" title="Copy"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Facebook Downloader -->
+            <div class="tool-card glass">
+                <div class="tool-icon">📘</div>
+                <h2>FB Video Saver</h2>
+                <div class="tool-content">
+                    <input type="text" id="fb-input" placeholder="Paste Facebook Video URL...">
+                    <button id="fb-btn" class="glow-btn">Download Video</button>
+                    <p class="tool-note" style="font-size: 0.8rem; color: var(--text-dim); text-align: center;">*Opens
+                        secure download gateway</p>
+                </div>
+            </div>
+
+            <!-- YouTube Downloader -->
+            <div class="tool-card glass">
+                <div class="tool-icon">▶️</div>
+                <h2>YT Downloader</h2>
+                <div class="tool-content">
+                    <input type="text" id="yt-input" placeholder="Paste YouTube Video URL...">
+                    <button id="yt-btn" class="glow-btn">Get Video</button>
+                    <p class="tool-note" style="font-size: 0.8rem; color: var(--text-dim); text-align: center;">*Opens
+                        secure download gateway</p>
+                </div>
+            </div>
+
+            <!-- Text Repeater Tool -->
+            <div class="tool-card glass">
+                <div class="tool-icon">🔁</div>
+                <h2>Text Multiplier</h2>
+                <div class="tool-content">
+                    <input type="text" id="repeat-text" placeholder="Text to repeat...">
+                    <div class="slider-container">
+                        <label>Count: <span id="repeat-count-val">10</span></label>
+                        <input type="range" id="repeat-count" min="1" max="1000" value="10">
+                    </div>
+                    <div class="checkbox-group">
+                        <label><input type="radio" name="sep" value="newline" checked> New Line</label>
+                        <label><input type="radio" name="sep" value="space"> Space</label>
+                    </div>
+                    <button id="repeat-btn" class="glow-btn">Multiply Text</button>
+                    <div id="repeat-result" class="result-area hidden">
+                        <textarea id="repeat-output" rows="5" readonly
+                            style="width:100%; background:rgba(0,0,0,0.3); color:white; border:1px solid var(--glass-border); border-radius:8px; resize:none;"></textarea>
+                        <button id="copy-repeat-btn" title="Copy" class="glow-btn"
+                            style="width:100%; margin-top:0.5rem;">Copy Result</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ad Placeholder Sidebar/Grid -->
+            <div class="tool-card ad-rect glass" title="Ad Space: Square (300x250)">
+                <span class="ad-label">Sponsored Partner</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 CyberTools. Your Passive Setup.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
